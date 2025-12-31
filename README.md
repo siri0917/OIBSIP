@@ -1,11 +1,19 @@
-TASK-1: Landing Page Description for Furniture Website
+# OIBSIP
 
-Discover stylish and high-quality furniture designed to elevate every corner of your home. This landing page introduces a wide range of furniture collections, including elegant dining sets for family moments, comfortable chairs for relaxation, and practical study tables for productive workspaces. With a focus on modern design and usability, the page highlights trusted products supported by over 5,000 customer reviews. Visually engaging sections, smooth navigation, and detailed product displays create an effortless browsing experience. Users can explore collections, add products to the cart, and connect for personalized assistance, making it easier to bring their dream home to life with comfort and style.
+TASK -1 
+Landing Page Description for Furniture Website
 
-TASK-2: Portfolio Website
+Discover elegant and quality furniture that transforms every space into a haven of comfort and style. Our landing page welcomes you to varied collections—from dining sets perfect for family gatherings, to plush chairs for relaxation, and functional study tables to enhance your workspace.
+With more than 5,000 customer reviews, we pride ourselves on offering trusted products that blend luxury and practicality. Explore eye-catching designs, effortless shopping, and detailed product showcases to inspire your next room makeover.
+Shop effortlessly, add your favorites to the cart, and reach out to us for personalized service.
+Let us help you decorate your dream home and experience the delight of truly exceptional furniture.
 
-Welcome to my portfolio! This website showcases my journey as a Data Science student with a strong interest in technology and web development. It highlights my academic background, technical skills, and project experience, reflecting my passion for data-driven problem solving and digital innovation. The portfolio is designed to present information in a clear and professional manner, allowing visitors to explore my education, skills, and completed projects. It also includes an option to download my resume, offering a complete overview of my professional profile and growth journey.
+TASK -2  Portfolio 
+ Welcome to my portfolio! Here you’ll discover my journey as a Mechanical Engineer who is passionate about web development and innovative digital solutions.With strong expertise in MERN stack, cloud computing, and programming languages like Python and Java, I create interactive websites and scalable applications.
+My projects range from e-commerce platforms to AI-powered chatbots, reflecting my commitment to leveraging technology for user-centric experiences. Explore my education, skills, and projects, and download my resume to learn more about my professional background
 
-TASK-3: Temperature Converter Web Application
+TASK -3 Temperature converter 
+The Temperature Converter is a simple and interactive web application designed to convert temperature values between Celsius, Fahrenheit, and Kelvin units. Users can input a temperature in any of the three fields, and the corresponding values in the other two units will be automatically calculated and displayed in real-time. The application features a visually appealing layout with easy-to-use input fields and a "Clear" button to reset all values.
 
-The Temperature Converter is a simple and interactive web application built to convert temperature values between Celsius, Fahrenheit, and Kelvin. Users can enter a value in any one of the input fields, and the corresponding values in the remaining units are calculated and displayed instantly. The application features a clean and user-friendly interface with easy-to-use input fields and a clear/reset button, ensuring a smooth and intuitive user experience while demonstrating real-time JavaScript functionality.
+
+
